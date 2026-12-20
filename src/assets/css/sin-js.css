@@ -1,0 +1,13 @@
+/* Solo se carga cuando el navegador no ejecuta JavaScript: el menu queda siempre visible. */
+.btn-menu { display: none !important; }
+
+@media (max-width: 1099px) {
+  .cabecera { position: static; }
+  .cabecera__fila { flex-wrap: wrap; padding-block: .75rem; }
+  .menu {
+    display: block; position: static; flex-basis: 100%;
+    max-height: none; padding: 0; border: 0; box-shadow: none;
+  }
+  .menu ul { flex-direction: row; flex-wrap: wrap; }
+  .menu a { padding: .5rem .8rem; font-size: .95rem; }
+}

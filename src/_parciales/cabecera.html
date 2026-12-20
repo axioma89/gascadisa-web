@@ -1,0 +1,40 @@
+<div class="barra-superior">
+  <div class="contenedor barra-superior__fila">
+    <ul class="barra-superior__enlaces">
+      <li><a href="/solicitar-servicio">Solicitar servicio</a></li>
+      <li><a href="/atencion-al-usuario#pqr">Radicar una PQR</a></li>
+      <li><a href="/atencion-al-usuario#canales">Punto de atención</a></li>
+    </ul>
+    <a class="barra-superior__emergencia" href="tel:{{tel_emergencias_e164}}">
+      {{icono:telefono}}
+      <span>Línea de emergencias <strong>{{tel_emergencias}}</strong></span>
+    </a>
+  </div>
+</div>
+<header class="cabecera">
+  <div class="contenedor cabecera__fila">
+    <a class="marca" href="/" aria-label="{{empresa}}, ir al inicio">
+      <img src="/assets/img/logo-mark.svg" alt="" width="66" height="48">
+      <span class="marca__texto">
+        <span class="marca__nombre">Gas Cadisa</span>
+        <span class="marca__tipo">S.A.S. E.S.P.</span>
+      </span>
+    </a>
+    <button class="btn-menu" type="button" aria-expanded="false" aria-controls="menu-principal">
+      <span class="btn-menu__abrir">{{icono:menu}}</span>
+      <span class="btn-menu__cerrar">{{icono:cerrar}}</span>
+      <span class="solo-lectores">Menú</span>
+    </button>
+    <nav class="menu" id="menu-principal" aria-label="Principal">
+      <ul>
+        <li><a href="/"{{activo:inicio}}>Inicio</a></li>
+        <li><a href="/solicitar-servicio"{{activo:solicitar}}>Solicitar servicio</a></li>
+        <li><a href="/nosotros"{{activo:nosotros}}>Nosotros</a></li>
+        <li><a href="/atencion-al-usuario"{{activo:atencion}}>Atención al usuario</a></li>
+        <li><a href="/seguridad"{{activo:seguridad}}>Seguridad</a></li>
+        <li><a href="/tarifas"{{activo:tarifas}}>Tarifas</a></li>
+        <li><a href="/informacion-legal"{{activo:legal}}>Información legal</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>

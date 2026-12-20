@@ -1,0 +1,90 @@
+---
+titulo: Tarifas
+descripcion: Tarifas del servicio de gas domiciliario por redes de Gas Cadisa S.A.S. E.S.P. en Cumaribo, Vichada. Conoce cómo se compone la tarifa y dónde consultar los valores vigentes.
+ruta: /tarifas
+seccion: tarifas
+---
+<section class="portada">
+  <div class="contenedor">
+    <ol class="migas" aria-label="Ruta de navegación">
+      <li><a href="/">Inicio</a></li>
+      <li aria-current="page">Tarifas</li>
+    </ol>
+    <h1>Tarifas</h1>
+    <p>El valor del servicio no lo fija libremente la empresa: se calcula con las fórmulas que define la Comisión de Regulación de Energía y Gas (CREG).</p>
+  </div>
+</section>
+
+<section class="seccion" aria-labelledby="titulo-vigentes" id="vigentes">
+  <div class="contenedor contenedor--estrecho">
+    <div class="encabezado">
+      <p class="sobretitulo">Tarifas vigentes</p>
+      <h2 id="titulo-vigentes">Valores del servicio en Cumaribo</h2>
+    </div>
+    <div class="aviso aviso--ambar">
+      {{icono:info}}
+      <p><strong>Publicación de tarifas.</strong> Las tarifas aplicables a cada periodo de facturación se publicarán en esta sección. Mientras tanto, puedes consultar el valor vigente en tu factura, en nuestro punto de atención ({{direccion}}, {{ciudad}}) o en la línea <a href="tel:{{tel_principal_e164}}">{{tel_principal}}</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="seccion seccion--gris" aria-labelledby="titulo-componentes" id="componentes">
+  <div class="contenedor">
+    <div class="encabezado">
+      <p class="sobretitulo">Así se calcula</p>
+      <h2 id="titulo-componentes">¿Qué pagas en la tarifa?</h2>
+      <p>La tarifa del gas por redes reúne los costos de toda la cadena, desde que el gas se compra hasta que llega medido a tu casa.</p>
+    </div>
+    <div class="rejilla rejilla--4">
+      <article class="tarjeta revelar">
+        <span class="tarjeta__icono">{{icono:llama}}</span>
+        <h3>Suministro</h3>
+        <p>El costo de comprar el gas licuado de petróleo a los productores o comercializadores mayoristas.</p>
+      </article>
+      <article class="tarjeta revelar">
+        <span class="tarjeta__icono">{{icono:tanque}}</span>
+        <h3>Transporte</h3>
+        <p>Llevar el gas desde la fuente de producción hasta el sistema de almacenamiento del municipio.</p>
+      </article>
+      <article class="tarjeta revelar">
+        <span class="tarjeta__icono">{{icono:red}}</span>
+        <h3>Distribución</h3>
+        <p>Operar y mantener el almacenamiento, la regulación y la red de tubería que llega hasta tu predio.</p>
+      </article>
+      <article class="tarjeta revelar">
+        <span class="tarjeta__icono">{{icono:documento}}</span>
+        <h3>Comercialización</h3>
+        <p>Leer los medidores, facturar, recaudar y atender a los usuarios.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" aria-labelledby="titulo-otros" id="otros-cobros">
+  <div class="contenedor dos-columnas">
+    <div>
+      <div class="encabezado">
+        <p class="sobretitulo">Además del consumo</p>
+        <h2 id="titulo-otros">Otros valores que puedes encontrar</h2>
+      </div>
+      <dl class="definiciones definiciones--amplia">
+        <dt>Subsidios y contribuciones</dt>
+        <dd>Cuando la ley y la regulación los establecen para tu estrato o tu tipo de uso, aparecen discriminados en la factura.</dd>
+        <dt>Cargo por conexión</dt>
+        <dd>Es el valor que cubre la acometida y el centro de medición al conectar un predio por primera vez.</dd>
+        <dt>Reconexión y reinstalación</dt>
+        <dd>Se cobran cuando el servicio se restablece después de una suspensión o de un corte por causas atribuibles al usuario.</dd>
+        <dt>Revisión periódica</dt>
+        <dd>La inspección obligatoria de la instalación interna la contratas tú con un organismo de inspección acreditado. <a href="/seguridad#revision-periodica">Conoce cómo funciona</a>.</dd>
+      </dl>
+    </div>
+    <aside class="lateral" aria-labelledby="titulo-reclamo">
+      <h2 id="titulo-reclamo" class="lateral__titulo">¿No estás de acuerdo con un cobro?</h2>
+      <p>Puedes presentar un reclamo sobre tu factura. Revisaremos las lecturas y la liquidación y te responderemos dentro de los 15 días hábiles siguientes.</p>
+      <a class="btn btn--primario btn--bloque" href="/atencion-al-usuario#pqr">Presentar un reclamo {{icono:flecha}}</a>
+      <p class="lateral__nota">La regulación tarifaria puede consultarse en el sitio de la <a href="https://www.creg.gov.co" rel="noopener">CREG</a>.</p>
+    </aside>
+  </div>
+</section>
+
+{{> ayuda}}

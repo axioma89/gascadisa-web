@@ -1,0 +1,7 @@
+# Finales de linea LF en todos los sistemas (el servidor construye en Linux)
+* text=auto eol=lf
+*.woff2 binary
+*.webp binary
+*.png binary
+*.jpg binary
+*.ico binary

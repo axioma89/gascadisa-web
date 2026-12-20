@@ -1,0 +1,5 @@
+.git
+dist
+originales
+__pycache__
+*.md

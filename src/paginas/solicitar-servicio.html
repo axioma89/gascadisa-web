@@ -1,0 +1,168 @@
+---
+titulo: Solicitar servicio
+descripcion: Conecta tu hogar, comercio o institución a la red de gas domiciliario de Gas Cadisa en Cumaribo, Vichada. Conoce los pasos, qué incluye la conexión y cómo hacer tu solicitud.
+ruta: /solicitar-servicio
+seccion: solicitar
+---
+<section class="portada">
+  <div class="contenedor">
+    <ol class="migas" aria-label="Ruta de navegación">
+      <li><a href="/">Inicio</a></li>
+      <li aria-current="page">Solicitar servicio</li>
+    </ol>
+    <h1>Solicitar servicio</h1>
+    <p>Conecta tu hogar o tu negocio a la red de gas. Te acompañamos desde la solicitud hasta que enciendes tu estufa.</p>
+  </div>
+</section>
+
+<section class="seccion" aria-labelledby="titulo-tipos">
+  <div class="contenedor">
+    <div class="encabezado">
+      <p class="sobretitulo">¿Para quién es?</p>
+      <h2 id="titulo-tipos">Gas por red para tu casa y tu negocio</h2>
+    </div>
+    <div class="rejilla rejilla--2">
+      <article class="tarjeta tarjeta--grande">
+        <span class="tarjeta__icono">{{icono:casa}}</span>
+        <h3>Hogares</h3>
+        <p>Gas continuo para cocinar, sin cargar ni cambiar cilindros. Pagas según lo que marca tu medidor.</p>
+        <ul class="lista-check">
+          <li>Suministro por tubería directamente a tu cocina.</li>
+          <li>Medidor individual: pagas tu consumo real.</li>
+          <li>Instalación revisada y certificada antes de entrar en servicio.</li>
+        </ul>
+      </article>
+      <article class="tarjeta tarjeta--grande">
+        <span class="tarjeta__icono">{{icono:edificio}}</span>
+        <h3>Comercios e instituciones</h3>
+        <p>Restaurantes, panaderías, hoteles, colegios y entidades: revisamos tu necesidad y diseñamos la conexión adecuada.</p>
+        <ul class="lista-check">
+          <li>Visita técnica para estimar tu consumo.</li>
+          <li>Instalación acorde con los equipos que usas.</li>
+          <li>Acompañamiento en la puesta en marcha.</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="aviso aviso--ambar">
+      {{icono:info}}
+      <p><strong>Conexiones en Cumaribo.</strong> La conexión de hogares de estratos 1, 2 y 3 se adelanta con aportes del Municipio de Cumaribo y de Gas Cadisa. Escríbenos o acércate a nuestro punto de atención para saber si tu vivienda está en la zona de cobertura.</p>
+    </div>
+  </div>
+</section>
+
+<section class="seccion seccion--gris" aria-labelledby="titulo-pasos" id="pasos">
+  <div class="contenedor dos-columnas">
+    <div>
+      <div class="encabezado">
+        <p class="sobretitulo">Paso a paso</p>
+        <h2 id="titulo-pasos">Así es el proceso de conexión</h2>
+      </div>
+      <ol class="pasos">
+        <li>
+          <h3>Haz tu solicitud</h3>
+          <p>Por WhatsApp, por teléfono, por correo o en nuestro punto de atención. Cuéntanos la dirección del predio y cómo contactarte.</p>
+        </li>
+        <li>
+          <h3>Verificamos la cobertura</h3>
+          <p>Confirmamos que la red pase frente a tu predio y programamos una visita técnica.</p>
+        </li>
+        <li>
+          <h3>Construimos tu conexión</h3>
+          <p>Instalamos la acometida, el centro de medición y la red interna hasta el punto donde irá tu gasodoméstico.</p>
+        </li>
+        <li>
+          <h3>Revisión previa y certificación</h3>
+          <p>Antes de darle gas a tu instalación, se inspecciona y se certifica que cumple las normas técnicas de seguridad.</p>
+        </li>
+        <li>
+          <h3>Puesta en servicio</h3>
+          <p>Habilitamos el suministro, te explicamos cómo usar la instalación y qué hacer ante cualquier novedad.</p>
+        </li>
+      </ol>
+    </div>
+
+    <aside class="lateral" aria-labelledby="titulo-incluye">
+      <h2 id="titulo-incluye" class="lateral__titulo">¿Qué incluye la conexión?</h2>
+      <ul class="lista-iconos">
+        <li>{{icono:red}}<span><strong>Acometida</strong>La derivación que va desde la red de la calle hasta tu predio.</span></li>
+        <li>{{icono:medidor}}<span><strong>Centro de medición</strong>Medidor y regulador que registran tu consumo y controlan la presión.</span></li>
+        <li>{{icono:casa}}<span><strong>Red interna</strong>La tubería dentro de tu predio, hasta el punto de conexión del gasodoméstico.</span></li>
+        <li>{{icono:revision}}<span><strong>Revisión previa</strong>Inspección y certificación de la instalación antes de ponerla en servicio.</span></li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<section class="seccion" aria-labelledby="titulo-solicitud" id="solicitud">
+  <div class="contenedor dos-columnas">
+    <div>
+      <div class="encabezado">
+        <p class="sobretitulo">Empieza ahora</p>
+        <h2 id="titulo-solicitud">Haz tu solicitud</h2>
+        <p>Completa tus datos y envíanos la solicitud por WhatsApp o por correo. Te contactaremos para continuar el proceso.</p>
+      </div>
+      <form class="formulario" data-formulario data-titulo="Solicitud de servicio de gas" data-asunto="Solicitud de servicio" data-correo="{{correo}}" data-whatsapp="{{whatsapp}}" action="mailto:{{correo}}" method="post" enctype="text/plain">
+        <div class="fila-campos">
+          <div class="campo">
+            <label for="sol-nombre">Nombre completo</label>
+            <input id="sol-nombre" name="Nombre" data-etiqueta="Nombre" type="text" autocomplete="name" required>
+          </div>
+          <div class="campo">
+            <label for="sol-telefono">Teléfono de contacto</label>
+            <input id="sol-telefono" name="Telefono" data-etiqueta="Teléfono" type="tel" autocomplete="tel" inputmode="tel" required>
+          </div>
+        </div>
+        <div class="fila-campos">
+          <div class="campo">
+            <label for="sol-tipo">Tipo de usuario</label>
+            <select id="sol-tipo" name="Tipo de usuario" data-etiqueta="Tipo de usuario" required>
+              <option value="Hogar">Hogar</option>
+              <option value="Comercio">Comercio</option>
+              <option value="Institución">Institución</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="sol-barrio">Barrio</label>
+            <input id="sol-barrio" name="Barrio" data-etiqueta="Barrio" type="text">
+          </div>
+        </div>
+        <div class="campo">
+          <label for="sol-direccion">Dirección del predio</label>
+          <input id="sol-direccion" name="Direccion" data-etiqueta="Dirección del predio" type="text" autocomplete="street-address" required>
+        </div>
+        <div class="campo">
+          <label for="sol-mensaje">Cuéntanos más <span class="opcional">(opcional)</span></label>
+          <textarea id="sol-mensaje" name="Mensaje" data-etiqueta="Mensaje" rows="3"></textarea>
+        </div>
+        <label class="casilla">
+          <input type="checkbox" required>
+          <span>Autorizo a Gas Cadisa S.A.S. E.S.P. a tratar mis datos para gestionar esta solicitud, según su <a href="/privacidad">política de tratamiento de datos personales</a>.</span>
+        </label>
+        <div class="formulario__acciones">
+          <button class="btn btn--verde" type="submit" name="canal" value="whatsapp">{{icono:whatsapp}} Enviar por WhatsApp</button>
+          <button class="btn btn--oscuro" type="submit" name="canal" value="correo">{{icono:correo}} Enviar por correo</button>
+        </div>
+        <p class="formulario__estado" data-estado role="status"></p>
+        <p class="formulario__nota">Al enviar se abre WhatsApp o tu aplicación de correo con el mensaje ya escrito: solo tienes que confirmar el envío. Este sitio no guarda tus datos.</p>
+      </form>
+    </div>
+
+    <aside class="lateral" aria-labelledby="titulo-necesitas">
+      <h2 id="titulo-necesitas" class="lateral__titulo">Ten a la mano</h2>
+      <ul class="lista-check">
+        <li>Tu documento de identidad.</li>
+        <li>La dirección exacta del predio.</li>
+        <li>Un documento que muestre tu relación con el predio (propietario, poseedor o arrendatario).</li>
+        <li>Un recibo de otro servicio público del predio, si lo tienes.</li>
+      </ul>
+      <p class="lateral__nota">Si te falta alguno, igual puedes iniciar la solicitud: te indicaremos cómo completarla.</p>
+      <div class="lateral__contacto">
+        <a class="btn btn--contorno btn--bloque" href="tel:{{tel_principal_e164}}">{{icono:telefono}} {{tel_principal}}</a>
+        <p>{{icono:ubicacion}} {{direccion}}, {{ciudad}}</p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+{{> ayuda}}

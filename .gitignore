@@ -1,0 +1,10 @@
+# Resultado de tools/construir.py (se genera en cada despliegue)
+dist/
+
+# Fotos y logo originales: pesan mucho y no se publican tal cual
+originales/
+
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

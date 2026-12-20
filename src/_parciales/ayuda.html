@@ -1,0 +1,34 @@
+<section class="seccion seccion--gris" aria-labelledby="titulo-ayuda">
+  <div class="contenedor">
+    <div class="encabezado">
+      <p class="sobretitulo">Estamos para ayudarte</p>
+      <h2 id="titulo-ayuda">¿Tienes alguna duda?</h2>
+    </div>
+    <div class="rejilla rejilla--4">
+      <article class="tarjeta tarjeta--contacto">
+        <span class="tarjeta__icono">{{icono:ubicacion}}</span>
+        <h3>Punto de atención</h3>
+        <p>{{direccion}}<br>{{ciudad}}</p>
+        <a class="enlace-flecha" href="{{mapa_url}}" rel="noopener">Ver en el mapa {{icono:externo}}</a>
+      </article>
+      <article class="tarjeta tarjeta--contacto">
+        <span class="tarjeta__icono">{{icono:telefono}}</span>
+        <h3>Línea de atención</h3>
+        <p><a class="telefono" href="tel:{{tel_principal_e164}}">{{tel_principal}}</a><br>Llamadas y WhatsApp.</p>
+        <a class="enlace-flecha" href="https://wa.me/{{whatsapp}}" rel="noopener">Escribir por WhatsApp {{icono:flecha}}</a>
+      </article>
+      <article class="tarjeta tarjeta--contacto tarjeta--emergencia">
+        <span class="tarjeta__icono">{{icono:alerta}}</span>
+        <h3>Línea de emergencias</h3>
+        <p><a class="telefono" href="tel:{{tel_emergencias_e164}}">{{tel_emergencias}}</a><br>Si hueles a gas, llama desde un lugar seguro.</p>
+        <a class="enlace-flecha" href="/seguridad#emergencia">Qué hacer en una emergencia {{icono:flecha}}</a>
+      </article>
+      <article class="tarjeta tarjeta--contacto">
+        <span class="tarjeta__icono">{{icono:pregunta}}</span>
+        <h3>Preguntas frecuentes</h3>
+        <p>Respuestas rápidas sobre conexión, factura, seguridad y trámites.</p>
+        <a class="enlace-flecha" href="/atencion-al-usuario#preguntas">Ver preguntas {{icono:flecha}}</a>
+      </article>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,272 @@
+---
+titulo: Atención al usuario
+descripcion: Canales de atención de Gas Cadisa S.A.S. E.S.P. en Cumaribo, Vichada. Radica peticiones, quejas, reclamos y recursos (PQR), entiende tu factura y conoce tus derechos y deberes como usuario.
+ruta: /atencion-al-usuario
+seccion: atencion
+---
+<section class="portada">
+  <div class="contenedor">
+    <ol class="migas" aria-label="Ruta de navegación">
+      <li><a href="/">Inicio</a></li>
+      <li aria-current="page">Atención al usuario</li>
+    </ol>
+    <h1>Atención al usuario</h1>
+    <p>Escríbenos, llámanos o visítanos. Aquí también puedes radicar tus peticiones, quejas, reclamos y recursos.</p>
+    <ul class="indice" aria-label="En esta página">
+      <li><a href="#canales">Canales</a></li>
+      <li><a href="#pqr">PQR</a></li>
+      <li><a href="#factura">Tu factura</a></li>
+      <li><a href="#derechos">Derechos y deberes</a></li>
+      <li><a href="#comunicados">Comunicados</a></li>
+      <li><a href="#preguntas">Preguntas frecuentes</a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="seccion" aria-labelledby="titulo-canales" id="canales">
+  <div class="contenedor">
+    <div class="encabezado">
+      <p class="sobretitulo">Canales de atención</p>
+      <h2 id="titulo-canales">Elige cómo quieres comunicarte</h2>
+    </div>
+    <div class="rejilla rejilla--4">
+      <article class="tarjeta tarjeta--contacto">
+        <span class="tarjeta__icono">{{icono:ubicacion}}</span>
+        <h3>Atención presencial</h3>
+        <p>{{direccion}}<br>{{ciudad}}</p>
+        <a class="enlace-flecha" href="{{mapa_url}}" rel="noopener">Ver en el mapa {{icono:externo}}</a>
+      </article>
+      <article class="tarjeta tarjeta--contacto">
+        <span class="tarjeta__icono">{{icono:telefono}}</span>
+        <h3>Línea de atención</h3>
+        <p><a class="telefono" href="tel:{{tel_principal_e164}}">{{tel_principal}}</a><br>Un solo número para llamadas y WhatsApp.</p>
+      </article>
+      <article class="tarjeta tarjeta--contacto">
+        <span class="tarjeta__icono">{{icono:whatsapp}}</span>
+        <h3>WhatsApp</h3>
+        <p>Atención por chat para solicitudes, dudas y seguimiento de tus trámites.</p>
+        <a class="enlace-flecha" href="https://wa.me/{{whatsapp}}" rel="noopener">Abrir chat {{icono:flecha}}</a>
+      </article>
+      <article class="tarjeta tarjeta--contacto">
+        <span class="tarjeta__icono">{{icono:correo}}</span>
+        <h3>Correo electrónico</h3>
+        <p>Para solicitudes escritas y envío de documentos.</p>
+        <a class="enlace-flecha" href="mailto:{{correo}}">{{correo}}</a>
+      </article>
+    </div>
+
+    <div class="aviso aviso--rojo">
+      {{icono:alerta}}
+      <p><strong>¿Es una emergencia?</strong> Si hueles a gas o hay una fuga, no uses estos canales de trámite: sal a un lugar seguro y llama de inmediato a la línea de emergencias <a href="tel:{{tel_emergencias_e164}}"><strong>{{tel_emergencias}}</strong></a>. <a href="/seguridad#emergencia">Ver qué hacer</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="seccion seccion--gris" aria-labelledby="titulo-pqr" id="pqr">
+  <div class="contenedor dos-columnas">
+    <div>
+      <div class="encabezado">
+        <p class="sobretitulo">PQR</p>
+        <h2 id="titulo-pqr">Peticiones, quejas, reclamos y recursos</h2>
+        <p>Tienes derecho a presentar solicitudes sobre el servicio y a recibir una respuesta de fondo. Puedes hacerlo de forma verbal o escrita, por cualquiera de nuestros canales, y no necesitas abogado ni intermediarios.</p>
+      </div>
+
+      <form class="formulario" data-formulario data-titulo="Radicación de PQR" data-asunto="PQR" data-correo="{{correo}}" data-whatsapp="{{whatsapp}}" action="mailto:{{correo}}" method="post" enctype="text/plain">
+        <div class="fila-campos">
+          <div class="campo">
+            <label for="pqr-tipo">Tipo de solicitud</label>
+            <select id="pqr-tipo" name="Tipo" data-etiqueta="Tipo de solicitud" data-asunto-extra required>
+              <option value="Petición">Petición</option>
+              <option value="Queja">Queja</option>
+              <option value="Reclamo">Reclamo</option>
+              <option value="Recurso">Recurso</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="pqr-usuario">Número de usuario <span class="opcional">(si lo tienes)</span></label>
+            <input id="pqr-usuario" name="Numero de usuario" data-etiqueta="Número de usuario" type="text" inputmode="numeric">
+          </div>
+        </div>
+        <div class="fila-campos">
+          <div class="campo">
+            <label for="pqr-nombre">Nombre completo</label>
+            <input id="pqr-nombre" name="Nombre" data-etiqueta="Nombre" type="text" autocomplete="name" required>
+          </div>
+          <div class="campo">
+            <label for="pqr-documento">Documento de identidad</label>
+            <input id="pqr-documento" name="Documento" data-etiqueta="Documento" type="text" inputmode="numeric" required>
+          </div>
+        </div>
+        <div class="fila-campos">
+          <div class="campo">
+            <label for="pqr-telefono">Teléfono</label>
+            <input id="pqr-telefono" name="Telefono" data-etiqueta="Teléfono" type="tel" autocomplete="tel" inputmode="tel" required>
+          </div>
+          <div class="campo">
+            <label for="pqr-correo">Correo para la respuesta <span class="opcional">(opcional)</span></label>
+            <input id="pqr-correo" name="Correo" data-etiqueta="Correo" type="email" autocomplete="email">
+          </div>
+        </div>
+        <div class="campo">
+          <label for="pqr-direccion">Dirección del predio</label>
+          <input id="pqr-direccion" name="Direccion" data-etiqueta="Dirección del predio" type="text" autocomplete="street-address" required>
+        </div>
+        <div class="campo">
+          <label for="pqr-mensaje">Describe tu solicitud</label>
+          <textarea id="pqr-mensaje" name="Solicitud" data-etiqueta="Solicitud" rows="5" required></textarea>
+        </div>
+        <label class="casilla">
+          <input type="checkbox" required>
+          <span>Autorizo a Gas Cadisa S.A.S. E.S.P. a tratar mis datos para tramitar esta solicitud, según su <a href="/privacidad">política de tratamiento de datos personales</a>.</span>
+        </label>
+        <div class="formulario__acciones">
+          <button class="btn btn--oscuro" type="submit" name="canal" value="correo">{{icono:correo}} Enviar por correo</button>
+          <button class="btn btn--verde" type="submit" name="canal" value="whatsapp">{{icono:whatsapp}} Enviar por WhatsApp</button>
+        </div>
+        <p class="formulario__estado" data-estado role="status"></p>
+        <p class="formulario__nota">Al enviar se abre tu aplicación de correo o WhatsApp con el mensaje ya escrito: solo tienes que confirmar el envío. Este sitio no guarda tus datos. Si necesitas adjuntar documentos, agrégalos en el mismo correo o chat.</p>
+      </form>
+    </div>
+
+    <aside class="lateral" aria-labelledby="titulo-pqr-info">
+      <h2 id="titulo-pqr-info" class="lateral__titulo">Lo que debes saber</h2>
+      <dl class="definiciones">
+        <dt>Petición</dt>
+        <dd>Solicitas información o una actuación de la empresa.</dd>
+        <dt>Queja</dt>
+        <dd>Manifiestas inconformidad con la atención o con la conducta de un funcionario.</dd>
+        <dt>Reclamo</dt>
+        <dd>Pides revisar la facturación o la prestación del servicio.</dd>
+        <dt>Recurso</dt>
+        <dd>Pides que se revise una decisión de la empresa con la que no estás de acuerdo.</dd>
+      </dl>
+      <ul class="lista-check">
+        <li><strong>15 días hábiles</strong> es el plazo que tenemos para responderte, contados desde que presentas tu solicitud (artículo 158 de la Ley 142 de 1994).</li>
+        <li>Contra las decisiones sobre facturación, suspensión, corte, terminación o negativa del servicio puedes presentar <strong>recurso de reposición</strong> ante la empresa y, en subsidio, el de <strong>apelación</strong> ante la Superintendencia de Servicios Públicos Domiciliarios, dentro de los cinco días hábiles siguientes a la notificación.</li>
+        <li>No se puede exigir el pago de la factura para atender un reclamo sobre ella; sí debes pagar los valores que no son objeto de reclamo.</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<section class="seccion" aria-labelledby="titulo-factura" id="factura">
+  <div class="contenedor">
+    <div class="encabezado">
+      <p class="sobretitulo">Tu factura</p>
+      <h2 id="titulo-factura">Entiende lo que pagas</h2>
+      <p>La factura te muestra cuánto gas consumiste y cómo se calculó el valor. Revísala cada periodo y guárdala.</p>
+    </div>
+    <div class="rejilla rejilla--3">
+      <article class="tarjeta">
+        <span class="tarjeta__icono">{{icono:medidor}}</span>
+        <h3>Consumo medido</h3>
+        <p>Encontrarás la lectura anterior y la actual de tu medidor. La diferencia es el gas que consumiste en el periodo.</p>
+      </article>
+      <article class="tarjeta">
+        <span class="tarjeta__icono">{{icono:tarifa}}</span>
+        <h3>Valor del servicio</h3>
+        <p>El consumo se liquida con la tarifa vigente del periodo. Conoce <a href="/tarifas">cómo se compone la tarifa</a>.</p>
+      </article>
+      <article class="tarjeta">
+        <span class="tarjeta__icono">{{icono:calendario}}</span>
+        <h3>Fecha de pago</h3>
+        <p>Paga antes de la fecha límite para evitar la suspensión del servicio y cobros por reconexión.</p>
+      </article>
+    </div>
+    <div class="aviso aviso--info">
+      {{icono:info}}
+      <p><strong>¿Dónde pago y qué hago si no me llega la factura?</strong> Consulta los puntos de pago autorizados y solicita una copia de tu factura en nuestro punto de atención o en la línea <a href="tel:{{tel_principal_e164}}">{{tel_principal}}</a>. Si no estás de acuerdo con un valor, <a href="#pqr">presenta un reclamo</a>: tienes hasta cinco meses desde la expedición de la factura.</p>
+    </div>
+  </div>
+</section>
+
+<section class="seccion seccion--gris" aria-labelledby="titulo-derechos" id="derechos">
+  <div class="contenedor">
+    <div class="encabezado">
+      <p class="sobretitulo">Usuarios</p>
+      <h2 id="titulo-derechos">Tus derechos y deberes</h2>
+    </div>
+    <div class="rejilla rejilla--2">
+      <article class="tarjeta tarjeta--grande">
+        <h3>Tienes derecho a</h3>
+        <ul class="lista-check">
+          <li>Recibir un servicio continuo, seguro y de calidad.</li>
+          <li>Que tu consumo se mida con instrumentos adecuados y pagar lo que realmente consumes.</li>
+          <li>Recibir tu factura oportunamente y con información clara.</li>
+          <li>Obtener información completa y veraz sobre el servicio y las tarifas.</li>
+          <li>Presentar peticiones, quejas, reclamos y recursos, y recibir respuesta en los plazos de ley.</li>
+          <li>Conocer el contrato de condiciones uniformes que rige el servicio.</li>
+          <li>Que tus datos personales se traten de forma segura.</li>
+        </ul>
+      </article>
+      <article class="tarjeta tarjeta--grande">
+        <h3>Te corresponde</h3>
+        <ul class="lista-check">
+          <li>Pagar tu factura dentro de los plazos.</li>
+          <li>Usar el gas de forma segura y solo para el uso que contrataste.</li>
+          <li>Cuidar el medidor y no manipular las redes ni las instalaciones.</li>
+          <li>Permitir la lectura del medidor y las revisiones técnicas.</li>
+          <li>Hacer la revisión periódica de tu instalación interna en los plazos de la regulación.</li>
+          <li>Hacer cualquier modificación de tu instalación con personal calificado e informarla a la empresa.</li>
+          <li>Avisar de inmediato sobre fugas, daños o anomalías.</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" aria-labelledby="titulo-comunicados" id="comunicados">
+  <div class="contenedor contenedor--estrecho">
+    <div class="encabezado">
+      <p class="sobretitulo">Comunicados</p>
+      <h2 id="titulo-comunicados">Novedades del servicio</h2>
+    </div>
+    <div class="vacio">
+      {{icono:check}}
+      <p><strong>No hay comunicados vigentes.</strong> Las suspensiones programadas, los mantenimientos de la red y los cambios en la atención se publicarán en esta sección.</p>
+    </div>
+  </div>
+</section>
+
+<section class="seccion seccion--gris" aria-labelledby="titulo-preguntas" id="preguntas">
+  <div class="contenedor contenedor--estrecho">
+    <div class="encabezado">
+      <p class="sobretitulo">Preguntas frecuentes</p>
+      <h2 id="titulo-preguntas">Resolvemos tus dudas</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>¿Cómo solicito el servicio de gas para mi vivienda?</summary>
+        <div><p>Haz tu solicitud por WhatsApp, por teléfono, por correo o en nuestro punto de atención. Verificamos que la red pase frente a tu predio y te explicamos los pasos. Conoce el proceso completo en <a href="/solicitar-servicio">Solicitar servicio</a>.</p></div>
+      </details>
+      <details>
+        <summary>¿Qué gas distribuye Gas Cadisa?</summary>
+        <div><p>Gas licuado de petróleo (GLP), el mismo gas de los cilindros, pero entregado por una red de tubería hasta tu casa y medido con un contador. Así pagas tu consumo real y no tienes que cargar ni cambiar cilindros.</p></div>
+      </details>
+      <details>
+        <summary>¿Qué hago si huele a gas?</summary>
+        <div><p>No enciendas ni apagues luces o aparatos, no prendas fuego, cierra la válvula de paso, abre puertas y ventanas, sal del lugar y llama desde afuera a la línea de emergencias <a href="tel:{{tel_emergencias_e164}}">{{tel_emergencias}}</a>. Consulta la guía completa en <a href="/seguridad#emergencia">Seguridad</a>.</p></div>
+      </details>
+      <details>
+        <summary>¿Qué es la revisión periódica y quién la hace?</summary>
+        <div><p>Es la inspección obligatoria de tu instalación interna de gas, que debe hacerse cada cinco años con un organismo de inspección acreditado. Te avisaremos cuando se acerque la fecha. Más detalles en <a href="/seguridad#revision-periodica">Revisión periódica</a>.</p></div>
+      </details>
+      <details>
+        <summary>¿Puedo agregar otro gasodoméstico o cambiar mi instalación?</summary>
+        <div><p>Sí, pero no lo hagas por tu cuenta. Toda modificación de la instalación interna debe realizarla personal calificado y quedar certificada. Contáctanos antes de hacer cualquier cambio.</p></div>
+      </details>
+      <details>
+        <summary>No estoy de acuerdo con el valor de mi factura. ¿Qué hago?</summary>
+        <div><p>Presenta un reclamo por cualquiera de nuestros canales, indicando el periodo y el motivo. Revisaremos las lecturas y la liquidación y te responderemos dentro de los 15 días hábiles siguientes. Mientras se resuelve, paga los valores que no estás reclamando.</p></div>
+      </details>
+      <details>
+        <summary>¿Qué pasa si no pago a tiempo?</summary>
+        <div><p>El incumplimiento en el pago puede dar lugar a la suspensión del servicio en los términos del contrato de condiciones uniformes y de la Ley 142 de 1994. Si tienes dificultades para pagar, comunícate con nosotros antes del vencimiento.</p></div>
+      </details>
+      <details>
+        <summary>Voy a excavar o construir cerca de la red. ¿Debo avisar?</summary>
+        <div><p>Sí. Las tuberías de gas van enterradas y un golpe puede causar una fuga. Avísanos antes de excavar para indicarte por dónde pasa la red. Lee más en <a href="/seguridad#excavaciones">Excavaciones cerca de la red</a>.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
