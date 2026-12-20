@@ -251,11 +251,6 @@ a:hover .enlace-flecha .icono, a.enlace-flecha:hover .icono { transform: transla
   padding: .5rem .95rem; border-radius: 999px;
   background: rgba(11, 45, 57, .88); color: var(--blanco); font-size: .85rem; line-height: 1.35;
 }
-/* Silueta de edificios del logo asomando por encima de la foto */
-.hero__adorno { position: absolute; z-index: 0; right: 2rem; top: -3.3rem; width: 8.5rem; height: auto; }
-.adorno__a { fill: var(--ambar); }
-.adorno__b { fill: var(--azul); }
-.adorno__c { fill: var(--petroleo); }
 
 /* ---------- Accesos rapidos ---------- */
 .accesos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; list-style: none; margin: 0; padding: 0; }
@@ -553,8 +548,6 @@ a:hover .enlace-flecha .icono, a.enlace-flecha:hover .icono { transform: transla
 
 @media (max-width: 959px) {
   .hero__rejilla, .banda, .banda--clara, .dos-columnas { grid-template-columns: minmax(0, 1fr); }
-  .hero__media { margin-top: 2.5rem; }
-  .hero__adorno { right: 1.5rem; top: -2.6rem; width: 6.5rem; }
   .lateral { position: static; }
   .accesos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .destacados { grid-template-columns: minmax(0, 1fr); }
