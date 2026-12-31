@@ -1,4 +1,7 @@
-## Estado actual (corte 20/12/2026)
+## Estado actual (corte 30/12/2026)
+- 30/12/2026: publicados los cargos de la Resolución CREG 502 242 de 2026 en `/tarifas`, con el PDF, más
+  menciones en información legal, Comunicados e inicio. El texto dice "desde que quede en firme": sirve
+  antes y después de la firmeza, no hay que cambiarlo.
 - v1 publicada en https://gascadisa.com el 20/12/2026 (Let's Encrypt, vence 20/03/2027 y Traefik lo
   renueva solo). www.gascadisa.com redirige 301 al dominio raíz (nginx).
 - Páginas: inicio, solicitar servicio, nosotros, atención al usuario, seguridad, tarifas,
@@ -13,8 +16,9 @@
 - Confirmar si la línea de emergencias es el mismo 311 899 5725 y si atiende 24 horas (el sitio no
   promete horario).
 - Horario de atención del punto de Cumaribo y puntos de pago autorizados: no se publican todavía.
-- Tarifas vigentes y contrato de condiciones uniformes: las secciones están listas, falta subir los
-  documentos aprobados.
+- Tarifa final de cada mes ($/m³ y cargo fijo ya actualizado): publicarla en `/tarifas#vigentes` cuando la
+  empresa la apruebe.
+- Contrato de condiciones uniformes: la sección está lista, falta subir el documento aprobado.
 - Revisión jurídica de `src/paginas/privacidad.html` (plantilla base Ley 1581 de 2012).
 - Validar los textos de historia y compromiso en `nosotros.html` y los pies de foto (fechas y lugares).
 - Opcional: cifras reales (usuarios conectados, kilómetros de red), redes sociales, Google Search

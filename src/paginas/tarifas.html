@@ -1,6 +1,6 @@
 ---
 titulo: Tarifas
-descripcion: Tarifas del servicio de gas domiciliario por redes de Gas Cadisa S.A.S. E.S.P. en Cumaribo, Vichada. Conoce cómo se compone la tarifa y dónde consultar los valores vigentes.
+descripcion: Cargos aprobados por la CREG para el gas por redes de Gas Cadisa S.A.S. E.S.P. en Cumaribo, Vichada, y cómo se compone la tarifa del servicio.
 ruta: /tarifas
 seccion: tarifas
 ---
@@ -16,15 +16,49 @@ seccion: tarifas
 </section>
 
 <section class="seccion" aria-labelledby="titulo-vigentes" id="vigentes">
-  <div class="contenedor contenedor--estrecho">
-    <div class="encabezado">
-      <p class="sobretitulo">Tarifas vigentes</p>
-      <h2 id="titulo-vigentes">Valores del servicio en Cumaribo</h2>
+  <div class="contenedor dos-columnas">
+    <div>
+      <div class="encabezado">
+        <p class="sobretitulo">Cargos aprobados</p>
+        <h2 id="titulo-vigentes">Cargos del servicio en Cumaribo</h2>
+        <p>La CREG aprobó los cargos de distribución y comercialización de gas licuado de petróleo (GLP) por redes para Cumaribo, Vichada.</p>
+      </div>
+      <div class="tabla-envoltura">
+        <table class="tabla tabla--valores" aria-labelledby="titulo-vigentes">
+          <thead>
+            <tr><th scope="col">Cargo</th><th scope="col">Valor aprobado</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Distribución <span>Construir, operar y mantener la red que lleva el gas hasta tu predio. Suma inversión ($&nbsp;6.795,45) y administración, operación y mantenimiento ($&nbsp;3.367,20).</span></th>
+              <td><strong>$&nbsp;10.162,65</strong> <span>por m³</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Comercialización, cargo fijo <span>Leer el medidor, facturar, recaudar y atender a los usuarios.</span></th>
+              <td><strong>$&nbsp;4.021,49</strong> <span>por factura</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="nota">Valores en pesos del 31 de diciembre de 2024. Cada mes se actualizan con los índices de precios del DANE, según las fórmulas de la CREG. El cargo de distribución es el mismo para usuarios residenciales y no residenciales.</p>
+      <div class="aviso aviso--ambar">
+        {{icono:info}}
+        <p><strong>Esta no es la tarifa completa.</strong> A estos cargos se suman la compra del gas, su transporte y la parte variable de la comercialización. La tarifa de cada periodo de facturación se publicará en esta sección. Si a tu estrato le corresponde subsidio, lo verás descontado en la factura. Si tienes dudas, visita nuestro punto de atención ({{direccion}}, {{ciudad}}) o llama al <a href="tel:{{tel_principal_e164}}">{{tel_principal}}</a>.</p>
+      </div>
     </div>
-    <div class="aviso aviso--ambar">
-      {{icono:info}}
-      <p><strong>Publicación de tarifas.</strong> Las tarifas aplicables a cada periodo de facturación se publicarán en esta sección. Mientras tanto, puedes consultar el valor vigente en tu factura, en nuestro punto de atención ({{direccion}}, {{ciudad}}) o en la línea <a href="tel:{{tel_principal_e164}}">{{tel_principal}}</a>.</p>
-    </div>
+    <aside class="lateral" aria-labelledby="titulo-resolucion">
+      <h2 id="titulo-resolucion" class="lateral__titulo">Resolución CREG 502&nbsp;242 de&nbsp;2026</h2>
+      <dl class="definiciones">
+        <dt>Fecha</dt>
+        <dd>12 de noviembre de 2026</dd>
+        <dt>Dónde aplica</dt>
+        <dd>Cumaribo, Vichada</dd>
+        <dt>Desde cuándo rige</dt>
+        <dd>Desde que la resolución quede en firme y por cinco años. Después sigue vigente hasta que la CREG apruebe nuevos cargos.</dd>
+      </dl>
+      <a class="btn btn--oscuro btn--bloque" href="/assets/documentos/resolucion-creg-502-242-2026.pdf">{{icono:documento}} Ver la resolución (PDF)</a>
+      <p class="lateral__nota">Texto completo con sus anexos: 19 páginas, 354&nbsp;KB. No incluye la constancia de firmas electrónicas, que contiene datos personales.</p>
+    </aside>
   </div>
 </section>
 
@@ -33,7 +67,7 @@ seccion: tarifas
     <div class="encabezado">
       <p class="sobretitulo">Así se calcula</p>
       <h2 id="titulo-componentes">¿Qué pagas en la tarifa?</h2>
-      <p>La tarifa del gas por redes reúne los costos de toda la cadena, desde que el gas se compra hasta que llega medido a tu casa.</p>
+      <p>La tarifa del gas por redes reúne los costos de toda la cadena, desde que el gas se compra hasta que llega medido a tu casa. El suministro, el transporte y la distribución se cobran por cada metro cúbico (m³) que consumes. La comercialización tiene una parte por m³ y un cargo fijo por factura.</p>
     </div>
     <div class="rejilla rejilla--4">
       <article class="tarjeta revelar">
@@ -49,7 +83,7 @@ seccion: tarifas
       <article class="tarjeta revelar">
         <span class="tarjeta__icono">{{icono:red}}</span>
         <h3>Distribución</h3>
-        <p>Operar y mantener el almacenamiento, la regulación y la red de tubería que llega hasta tu predio.</p>
+        <p>Construir, operar y mantener el almacenamiento, la regulación y la red de tubería que llega hasta tu predio.</p>
       </article>
       <article class="tarjeta revelar">
         <span class="tarjeta__icono">{{icono:documento}}</span>

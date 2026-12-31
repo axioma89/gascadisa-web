@@ -20,8 +20,10 @@ Todos estos datos viven en `src/sitio.json`: se cambian ahí y se reflejan en to
 - `src/_layout.html` + `src/_parciales/` — armazón, cabecera, pie, botones flotantes, bloque de ayuda.
 - `src/paginas/*.html` — una página por archivo, con cabecera `---` (titulo, descripcion, ruta, seccion).
 - `src/_iconos.json` — iconos SVG de trazo; se insertan con `{{icono:nombre}}`.
-- `src/assets/` — css, js, fuentes (Inter y Montserrat locales) e imágenes ya optimizadas.
-- `src/raiz/` — archivos de la raíz del sitio (robots.txt, site.webmanifest).
+- `src/assets/` — css, js, fuentes (Inter y Montserrat locales), imágenes ya optimizadas y
+  `documentos/` (PDF para descargar).
+- `src/raiz/` — archivos de texto de la raíz del sitio (robots.txt, site.webmanifest). Un PDF aquí rompe
+  la construcción: se leen como texto.
 - `tools/construir.py` — genera `dist/` (no se versiona). Falla si hay enlaces rotos, marcadores sin
   resolver o algo que la CSP bloquearía (`style=""`, `<script>` en línea, `onclick=`).
 - `tools/preparar_imagenes.py` — recorta y convierte las fotos de `originales/` (carpeta local, no se
@@ -52,6 +54,11 @@ docker build -t gascadisa-web . && docker run --rm -p 8088:80 gascadisa-web
 - No publicar cifras, tarifas, horarios, número de usuarios ni datos de contratos que la empresa no
   haya confirmado. Tampoco la dirección registrada en Neiva ni datos personales del representante.
 - Lo regulatorio (plazos de PQR, revisión periódica, recursos) cita la norma: si se edita, verificarla.
+- Cargos de `/tarifas`: salen de la Resolución CREG 502 242 de 2026 (artículos 5 y 8), en pesos del
+  31/12/2024. No son la tarifa final por m³: no presentarlos como si lo fueran.
+- Los PDF oficiales se publican sin la constancia de firmas electrónicas, que trae datos personales de los
+  firmantes. De la resolución van las hojas 1 a 19.
+- El repositorio es público: no dejar en estas notas datos internos de la empresa ni de trámites.
 - CSS y JS se enlazan con `?v=<huella>` automática. Una imagen que se reemplace debe guardarse con
   otro nombre (caché de 7 días).
 
